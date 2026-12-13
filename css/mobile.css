@@ -1,0 +1,57 @@
+/* Phone layout and quick-contact bar. Loaded on every page after tailwind.css. */
+
+/* Keep anchored headings clear of the fixed header. */
+html { scroll-padding-top: 90px; }
+
+/* The bar is for phones only. Larger screens keep the floating WhatsApp button. */
+.mobile-actionbar { display: none; }
+
+@media (max-width: 767px) {
+  /* Leave room at the bottom so the last content is not hidden behind the bar. */
+  body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+
+  /* The bar already has WhatsApp, so the floating circle is hidden on phones. */
+  #wa-btn { display: none !important; }
+
+  .mobile-actionbar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 10000;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    background: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    box-shadow: 0 -6px 20px rgba(15, 23, 42, 0.10);
+  }
+  .mobile-actionbar.is-hidden { display: none; }
+  .mobile-actionbar a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    min-height: 56px;
+    border-radius: 12px;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.1;
+  }
+  .mobile-actionbar a i { font-size: 20px; }
+  .mobile-actionbar .mab-call { background: #0f766e; }
+  .mobile-actionbar .mab-wa { background: #128c7e; }
+  .mobile-actionbar .mab-quote { background: #0f172a; }
+  .mobile-actionbar a:active { opacity: 0.85; }
+
+  /* Larger tap targets in the open menu. */
+  #mobile-menu a { display: flex; align-items: center; min-height: 44px; }
+
+  /* Stops iPhones from zooming in when a form field is tapped. */
+  input, select, textarea { font-size: 16px; }
+}
