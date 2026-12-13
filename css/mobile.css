@@ -106,3 +106,5 @@ html { scroll-padding-top: 90px; }
 .office-address { text-align: center; margin: 32px auto 0; color: #374151; line-height: 1.7; }
 .office-address .office-directions { margin-top: 12px; }
 .office-subheading { text-align: center; font-size: 18px; font-weight: 700; color: #111827; margin: 40px 0 20px; }
+.leader-text { text-align: center; }
+@media (min-width: 768px) { .leader-text { text-align: left; } }
