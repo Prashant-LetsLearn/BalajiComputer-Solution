@@ -1,0 +1,31 @@
+# Balaji Computer Solution
+
+> Computer and laptop sales, annual maintenance contracts (AMC), computer support, IT infrastructure and equipment rental for businesses in Delhi NCR. Office: 408, Mansarovar Building, 90 Nehru Place, New Delhi 110019, India.
+
+## Services
+- [Computer sales](https://balajics.in/computer-sales.html): desktops, laptops and computer accessories for businesses
+- [Laptop sales](https://balajics.in/laptop-sales.html)
+- [Desktop computers](https://balajics.in/desktop-computers.html)
+- [Computer AMC](https://balajics.in/computer-amc.html): annual maintenance contracts for desktops, laptops and IT assets
+- [Laptop AMC](https://balajics.in/laptop-amc.html)
+- [Desktop AMC](https://balajics.in/desktop-amc.html)
+- [Computer support](https://balajics.in/computer-support.html)
+- [Managed services](https://balajics.in/managed-services.html)
+- [IT infrastructure](https://balajics.in/it-infrastructure.html)
+- [Bulk laptop supply](https://balajics.in/bulk-laptop-supply.html)
+- [Corporate IT procurement](https://balajics.in/corporate-it-procurement.html)
+- [Computer accessories](https://balajics.in/computer-accessories.html)
+- Laptop, desktop and printer rental: described on the homepage, https://balajics.in/
+
+## Guides
+- [Blog](https://balajics.in/blog.html)
+- [Signs your laptop needs repair](https://balajics.in/blog-laptop-repair-signs.html)
+- [How to choose an IT support company in Delhi NCR](https://balajics.in/how-to-choose-it-support-company.html)
+- [What is a computer AMC, and do you need one?](https://balajics.in/what-is-computer-amc.html)
+
+## Company
+- [About](https://balajics.in/about.html)
+- [Contact](https://balajics.in/contact.html)
+- [Privacy policy](https://balajics.in/privacy-policy.html)
+- [Terms of service](https://balajics.in/terms.html)
+- Email: info@balajics.in
