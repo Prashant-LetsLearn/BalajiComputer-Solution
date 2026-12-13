@@ -80,3 +80,28 @@ html { scroll-padding-top: 90px; }
 @media (max-width: 639px) {
   #partner-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Office photos and address on the homepage. */
+.office-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  justify-items: center;
+  max-width: 720px;
+  margin: 0 auto;
+}
+@media (min-width: 768px) {
+  .office-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.office-photo { margin: 0; width: 100%; max-width: 300px; text-align: center; }
+.office-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+}
+.office-photo figcaption { margin-top: 10px; font-size: 14px; font-weight: 600; color: #4b5563; }
+.office-address { text-align: center; margin: 32px auto 0; color: #374151; line-height: 1.7; }
+.office-address .office-directions { margin-top: 12px; }
