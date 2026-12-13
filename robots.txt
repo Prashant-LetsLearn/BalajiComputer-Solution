@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://balajics.in/sitemap.xml
